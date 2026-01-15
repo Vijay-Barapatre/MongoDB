@@ -1,0 +1,12 @@
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\bin\Debug\net8.0\MongoDbLearning.Core.deps.json
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\bin\Debug\net8.0\MongoDbLearning.Core.dll
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\bin\Debug\net8.0\MongoDbLearning.Core.pdb
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\obj\Debug\net8.0\MongoDbLearning.Core.csproj.AssemblyReference.cache
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\obj\Debug\net8.0\MongoDbLearning.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\obj\Debug\net8.0\MongoDbLearning.Core.AssemblyInfoInputs.cache
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\obj\Debug\net8.0\MongoDbLearning.Core.AssemblyInfo.cs
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\obj\Debug\net8.0\MongoDbLearning.Core.csproj.CoreCompileInputs.cache
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\obj\Debug\net8.0\MongoDbLearning.Core.dll
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\obj\Debug\net8.0\refint\MongoDbLearning.Core.dll
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\obj\Debug\net8.0\MongoDbLearning.Core.pdb
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Core\obj\Debug\net8.0\ref\MongoDbLearning.Core.dll

@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MongoDbLearning.Core/1.0.0": {
+        "dependencies": {
+          "MongoDB.Bson": "2.23.0"
+        },
+        "runtime": {
+          "MongoDbLearning.Core.dll": {}
+        }
+      },
+      "MongoDB.Bson/2.23.0": {
+        "runtime": {
+          "lib/netstandard2.1/MongoDB.Bson.dll": {
+            "assemblyVersion": "2.23.0.0",
+            "fileVersion": "2.23.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MongoDbLearning.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MongoDB.Bson/2.23.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kfWiI3HJofHXvOT2v9scAV8g3ggGH6ySS0o9T7QKtvQYYFeqD+bcnGYH5JmHqmSMr/hSPs1l9Ooy07c1mplDvg==",
+      "path": "mongodb.bson/2.23.0",
+      "hashPath": "mongodb.bson.2.23.0.nupkg.sha512"
+    }
+  }
+}

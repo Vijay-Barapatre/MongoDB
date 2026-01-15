@@ -1,0 +1,15 @@
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\bin\Debug\net8.0\MongoDbLearning.Infrastructure.deps.json
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\bin\Debug\net8.0\MongoDbLearning.Infrastructure.dll
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\bin\Debug\net8.0\MongoDbLearning.Infrastructure.pdb
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\bin\Debug\net8.0\MongoDbLearning.Core.dll
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\bin\Debug\net8.0\MongoDbLearning.Core.pdb
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\obj\Debug\net8.0\MongoDbLearning.Infrastructure.csproj.AssemblyReference.cache
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\obj\Debug\net8.0\MongoDbLearning.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\obj\Debug\net8.0\MongoDbLearning.Infrastructure.AssemblyInfoInputs.cache
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\obj\Debug\net8.0\MongoDbLearning.Infrastructure.AssemblyInfo.cs
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\obj\Debug\net8.0\MongoDbLearning.Infrastructure.csproj.CoreCompileInputs.cache
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\obj\Debug\net8.0\MongoDbL.51B72547.Up2Date
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\obj\Debug\net8.0\MongoDbLearning.Infrastructure.dll
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\obj\Debug\net8.0\refint\MongoDbLearning.Infrastructure.dll
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\obj\Debug\net8.0\MongoDbLearning.Infrastructure.pdb
+D:\MyPOC\MongoDB\mongodb-learning-project\src\MongoDbLearning.Infrastructure\obj\Debug\net8.0\ref\MongoDbLearning.Infrastructure.dll

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "I5VlynjpZvk=",
+  "success": true,
+  "projectFilePath": "D:\\MyPOC\\MongoDB\\mongodb-learning-project\\src\\MongoDbLearning.Core\\MongoDbLearning.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Vijay\\.nuget\\packages\\mongodb.bson\\2.23.0\\mongodb.bson.2.23.0.nupkg.sha512",
+    "C:\\Users\\Vijay\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\Vijay\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\5.0.0\\system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
